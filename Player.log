@@ -1,0 +1,963 @@
+Mono path[0] = 'E:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/Managed'
+Mono config path = 'E:/SteamLibrary/steamapps/common/RimWorld/MonoBleedingEdge/etc'
+[PhysX] Initialized MultithreadedTaskDispatcher with 12 workers.
+Initialize engine version: 2022.3.35f1 (011206c7a712)
+[Subsystems] Discovering subsystems at path E:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/UnitySubsystems
+GfxDevice: creating device client; threaded=1; jobified=0
+Direct3D:
+    Version:  Direct3D 11.0 [level 11.1]
+    Renderer: NVIDIA GeForce GTX 1080 (ID=0x1b80)
+    Vendor:   NVIDIA
+    VRAM:     8059 MB
+    Driver:   32.0.15.6094
+Begin MonoManager ReloadAssembly
+- Loaded All Assemblies, in 10.048 seconds
+- Finished resetting the current domain, in  0.002 seconds
+<RI> Initializing input.
+<RI> Input initialized.
+<RI> Initialized touch support.
+[PhysX] Initialized MultithreadedTaskDispatcher with 12 workers.
+UnloadTime: 1.315200 ms
+Command line arguments: -disable-compute-shaders -popupwindow
+RimWorld 1.6.4850 rev646
+Tried loading mod with the same packageId multiple times: Fluffy.Pharmacist. Ignoring the duplicates.
+E:\SteamLibrary\steamapps\workshop\content\294100\3256204706
+E:\SteamLibrary\steamapps\workshop\content\294100\3527418098
+More than one value for a same version of List`1 named modDependenciesByVersion
+Tried loading mod with the same packageId multiple times: Fluffy.Pharmacist. Ignoring the duplicates.
+E:\SteamLibrary\steamapps\workshop\content\294100\2880823401
+E:\SteamLibrary\steamapps\workshop\content\294100\3527418098
+Tried loading mod with the same packageId multiple times: rimfridge.kv.rw. Ignoring the duplicates.
+E:\SteamLibrary\steamapps\workshop\content\294100\2878183338
+E:\SteamLibrary\steamapps\workshop\content\294100\2898411376
+Tried loading mod with the same packageId multiple times: kikohi.ColoredDeepResources. Ignoring the duplicates.
+E:\SteamLibrary\steamapps\workshop\content\294100\2791102835
+E:\SteamLibrary\steamapps\workshop\content\294100\3203269467
+Tried loading mod with the same packageId multiple times: kikohi.whatsforsale. Ignoring the duplicates.
+E:\SteamLibrary\steamapps\workshop\content\294100\2396808851
+E:\SteamLibrary\steamapps\workshop\content\294100\3203277064
+Tried loading mod with the same packageId multiple times: hatti.qualitybuilder. Ignoring the duplicates.
+E:\SteamLibrary\steamapps\workshop\content\294100\754637870
+E:\SteamLibrary\steamapps\workshop\content\294100\3512466087
+Tried loading mod with the same packageId multiple times: Fluffy.WorkTab. Ignoring the duplicates.
+E:\SteamLibrary\steamapps\workshop\content\294100\725219116
+E:\SteamLibrary\steamapps\workshop\content\294100\3453549086
+Fallback handler could not load library E:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-00000161218D1840.dll
+Fallback handler could not load library E:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-0000016121ABB170.dll
+[HugsLib] version 12.0.0
+[HugsLib] early-initializing AllowTool
+Fallback handler could not load library E:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-0000016128313020.dll
+[ChronosPointer] Harmony patches applied.
+DubsMintMenus v1.3.1086
+[Interaction Bubbles v4.2] Initialized
+Initializing LightsOut [2025.8.10.12]
+[NutrientPasteDispenserCommand 0.3.0] Mod Loaded.
+Fallback handler could not load library E:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-000001612A03EF70.dll
+[RimHUD v1.17.5] Initialized
+[Romance on the Rim] Interaction Bubble compatibility patch applied.
+SatisfiedStorage loading
+Fluffy Breakdowns :: Initialized
+[Peer Pressure v1.0.0.0] Mod initialized.
+[WhileYouAreNearby 0.8.0] Mod Loaded.
+[While You're Up (1.6 patch)] You're welcome to 'Share logs' to my Discord: https://discord.gg/pnZGQAN 
+[While You're Up (1.6 patch)] Likely conflict with one of: Build From Inventory - Continued
+Error while instantiating a mod of type WhileYoureUp.Mod: System.Reflection.TargetInvocationException: Exception has been thrown by the target of an invocation. ---> HarmonyLib.HarmonyException: Patching exception in method Verse.AI.Job RimWorld.WorkGiver_ConstructDeliverResources::ResourceDeliverJobFor(Verse.Pawn pawn, RimWorld.IConstructible c, System.Boolean canRemoveExistingFloorUnderNearbyNeeders, System.Boolean forced) ---> System.Reflection.TargetInvocationException: Exception has been thrown by the target of an invocation. ---> CodeOptimist.Transpiler+CodeNotFoundException: Unmatched predicate in calling method: static System.Collections.Generic.IEnumerable`1<HarmonyLib.CodeInstruction> WhileYoureUp.WorkGiver_ConstructDeliverResources__ResourceDeliverJobFor_Patch::BeforeSupplyDetour(System.Collections.Generic.IEnumerable`1<HarmonyLib.CodeInstruction> _codes, System.Reflection.Emit.ILGenerator generator, System.Reflection.MethodBase __originalMethod)
+[Ref CE32B4BE]
+  at CodeOptimist.Transpiler.TryFind (System.Predicate`1[T] match, System.Func`1[TResult] resultFunc) [0x00046] in <efd6be147655436ca5b3f29fc88bcefa>:0 
+  at CodeOptimist.Transpiler.TryFindCodeIndex (System.Int32 startIndex, System.Predicate`1[T] match) [0x0001c] in <efd6be147655436ca5b3f29fc88bcefa>:0 
+  at WhileYoureUp.Mod+WorkGiver_ConstructDeliverResources__ResourceDeliverJobFor_Patch.BeforeSupplyDetour (System.Collections.Generic.IEnumerable`1[T] _codes, System.Reflection.Emit.ILGenerator generator, System.Reflection.MethodBase __originalMethod) [0x0009e] in <efd6be147655436ca5b3f29fc88bcefa>:0 
+(wrapper managed-to-native) System.Reflection.RuntimeMethodInfo.InternalInvoke(System.Reflection.RuntimeMethodInfo,object,object[],System.Exception&)
+  at System.Reflection.RuntimeMethodInfo.Invoke (System.Object obj, System.Reflection.BindingFlags invokeAttr, System.Reflection.Binder binder, System.Object[] parameters, System.Globalization.CultureInfo culture) [0x0006a] in <51fded79cd284d4d911c5949aff4cb21>:0 
+   --- End of inner exception stack trace ---
+[Ref 610E83C5]
+  at System.Reflection.RuntimeMethodInfo.Invoke (System.Object obj, System.Reflection.BindingFlags invokeAttr, System.Reflection.Binder binder, System.Object[] parameters, System.Globalization.CultureInfo culture) [0x00083] in <51fded79cd284d4d911c5949aff4cb21>:0 
+  at System.Reflection.MethodBase.Invoke (System.Object obj, System.Object[] parameters) [0x00000] in <51fded79cd284d4d911c5949aff4cb21>:0 
+  at HarmonyLib.CodeTranspiler+<>c__DisplayClass11_0.<GetResult>b__0 (System.Reflection.MethodInfo transpiler) [0x0004b] in <e53399289d9b419d83f9f5b02c5cf609>:0 
+  at System.Collections.Generic.List`1[T].ForEach (System.Action`1[T] action) [0x0001e] in <51fded79cd284d4d911c5949aff4cb21>:0 
+  at HarmonyLib.CodeTranspiler.GetResult (System.Reflection.Emit.ILGenerator generator, System.Reflection.MethodBase method) [0x00020] in <e53399289d9b419d83f9f5b02c5cf609>:0 
+  at HarmonyLib.MethodBodyReader.FinalizeILCodes (System.Collections.Generic.List`1[T] transpilers, System.Boolean stripLastReturn, System.Boolean& hasReturnCode, System.Boolean& methodEndsInDeadCode, System.Collections.Generic.List`1[T] endLabels) [0x0012b] in <e53399289d9b419d83f9f5b02c5cf609>:0 
+  at HarmonyLib.MethodCopier.Finalize (System.Boolean stripLastReturn, System.Boolean& hasReturnCode, System.Boolean& methodEndsInDeadCode, System.Collections.Generic.List`1[T] endLabels) [0x00000] in <e53399289d9b419d83f9f5b02c5cf609>:0 
+  at HarmonyLib.MethodCreator.CreateReplacement () [0x003ff] in <e53399289d9b419d83f9f5b02c5cf609>:0 
+  at HarmonyLib.PatchFunctions.UpdateWrapper (System.Reflection.MethodBase original, HarmonyLib.PatchInfo patchInfo) [0x0007c] in <e53399289d9b419d83f9f5b02c5cf609>:0 
+  at HarmonyLib.PatchClassProcessor.ProcessPatchJob (HarmonyLib.PatchJobs`1+Job[T] job) [0x000f8] in <e53399289d9b419d83f9f5b02c5cf609>:0 
+   --- End of inner exception stack trace ---
+[Ref 696E7AE4]
+  at HarmonyLib.PatchClassProcessor.ReportException (System.Exception exception, System.Reflection.MethodBase original) [0x0013c] in <e53399289d9b419d83f9f5b02c5cf609>:0 
+  at HarmonyLib.PatchClassProcessor.Patch () [0x00096] in <e53399289d9b419d83f9f5b02c5cf609>:0 
+  at HarmonyLib.Harmony.<PatchAll>b__10_1 (System.Type type) [0x00007] in <e53399289d9b419d83f9f5b02c5cf609>:0 
+  at HarmonyLib.CollectionExtensions.Do[T] (System.Collections.Generic.IEnumerable`1[T] sequence, System.Action`1[T] action) [0x00014] in <e53399289d9b419d83f9f5b02c5cf609>:0 
+  at HarmonyLib.CollectionExtensions.DoIf[T] (System.Collections.Generic.IEnumerable`1[T] sequence, System.Func`2[T,TResult] condition, System.Action`1[T] action) [0x00007] in <e53399289d9b419d83f9f5b02c5cf609>:0 
+  at HarmonyLib.Harmony.PatchAll (System.Reflection.Assembly assembly) [0x00006] in <e53399289d9b419d83f9f5b02c5cf609>:0 
+  at HarmonyLib.Harmony.PatchAll () [0x0001d] in <e53399289d9b419d83f9f5b02c5cf609>:0 
+WhileYoureUp.Mod..ctor(ModContentPack content)
+(wrapper managed-to-native) System.Reflection.RuntimeConstructorInfo.InternalInvoke(System.Reflection.RuntimeConstructorInfo,object,object[],System.Exception&)
+  at System.Reflection.RuntimeConstructorInfo.InternalInvoke (System.Object obj, System.Object[] parameters, System.Boolean wrapExceptions) [0x00005] in <51fded79cd284d4d911c5949aff4cb21>:0 
+   --- End of inner exception stack trace ---
+[Ref 524922FF]
+  at System.Reflection.RuntimeConstructorInfo.InternalInvoke (System.Object obj, System.Object[] parameters, System.Boolean wrapExceptions) [0x0001a] in <51fded79cd284d4d911c5949aff4cb21>:0 
+  at System.Reflection.RuntimeConstructorInfo.DoInvoke (System.Object obj, System.Reflection.BindingFlags invokeAttr, System.Reflection.Binder binder, System.Object[] parameters, System.Globalization.CultureInfo culture) [0x00086] in <51fded79cd284d4d911c5949aff4cb21>:0 
+  at System.Reflection.RuntimeConstructorInfo.Invoke (System.Reflection.BindingFlags invokeAttr, System.Reflection.Binder binder, System.Object[] parameters, System.Globalization.CultureInfo culture) [0x00000] in <51fded79cd284d4d911c5949aff4cb21>:0 
+  at System.RuntimeType.CreateInstanceImpl (System.Reflection.BindingFlags bindingAttr, System.Reflection.Binder binder, System.Object[] args, System.Globalization.CultureInfo culture, System.Object[] activationAttributes, System.Threading.StackCrawlMark& stackMark) [0x0022b] in <51fded79cd284d4d911c5949aff4cb21>:0 
+  at System.Activator.CreateInstance (System.Type type, System.Reflection.BindingFlags bindingAttr, System.Reflection.Binder binder, System.Object[] args, System.Globalization.CultureInfo culture, System.Object[] activationAttributes) [0x0009c] in <51fded79cd284d4d911c5949aff4cb21>:0 
+  at System.Activator.CreateInstance (System.Type type, System.Object[] args) [0x00000] in <51fded79cd284d4d911c5949aff4cb21>:0 
+  at Verse.LoadedModManager.CreateModClasses () [0x00085] in <239ae808e7f5427aa8022d09e89ee1ed>:0 
+ReGrowth 2 5.1-rev6
+Type TabulaRasa.UpdateDef is not a Def type or could not be found, in file UpdateInfo.xml. Context: <TabulaRasa.UpdateDef ParentName="ScrollableGenelist_UpdateInfoBase"><defName>ScrollableGenelist_1_5_1</defName><date>2025/6/11</date><content>The features of this mod has now been included in the game. This mod will not be further updated but will stay up to support the previous versions of the game.</content></TabulaRasa.UpdateDef>
+Key binding conflict: MainTab_kNumbersOverviewTab and OpenMapSearch are both bound to Z.
+Key binding conflict: OpenMapSearch and MainTab_kNumbersOverviewTab are both bound to Z.
+Quarry:: Total 6 quarryable terrain found, processed: Sandstone, Granite, Limestone, Slate, Marble, Vacstone
+[Scattered Flames] Integrated with Simple FX: Smoke.
+[Scattered Flames] Integrated with Simple FX: Smoke.
+KCSG has Created 7282 symbolDefs for vanilla and DLCs
+[Simple FX: Splashes] The following terrains have been defined as being hard:
+ - rough-hewn vacstone
+ - rough vacstone
+ - rough-hewn marble
+ - rough marble
+ - rough-hewn slate
+ - rough slate
+ - rough-hewn limestone
+ - rough limestone
+ - rough-hewn granite
+ - rough granite
+ - rough-hewn sandstone
+ - rough sandstone
+ - ancient heavy bridge
+ - heavy bridge
+ - gravship substructure
+ - vacstone flagstone
+ - vacstone tile
+ - bioferrite plate
+ - hex tile
+ - totemic vacstone tile
+ - totemic marble tile
+ - totemic slate tile
+ - totemic limestone tile
+ - totemic granite tile
+ - totemic sandstone tile
+ - spikecore plates
+ - vacstone spikecore tile
+ - marble spikecore tile
+ - slate spikecore tile
+ - limestone spikecore tile
+ - granite spikecore tile
+ - sandstone spikecore tile
+ - morbid vacstone tile
+ - morbid marble tile
+ - morbid slate tile
+ - morbid limestone tile
+ - morbid granite tile
+ - morbid sandstone tile
+ - fine vacstone tile
+ - fine marble tile
+ - fine slate tile
+ - fine limestone tile
+ - fine granite tile
+ - fine sandstone tile
+ - broken asphalt
+ - marble flagstone
+ - slate flagstone
+ - limestone flagstone
+ - granite flagstone
+ - sandstone flagstone
+ - marble tile
+ - slate tile
+ - limestone tile
+ - granite tile
+ - sandstone tile
+ - sterile tile
+ - gold tile
+ - silver tile
+ - steel tile
+ - paved tile
+ - concrete
+Fallback handler could not load library E:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/MonoBleedingEdge/data-00000162384CF9F0.dll
+[Assign Animal Food v1.6.4] Initialized
+[Assign Animal Food v1.6.4] AnimalsTabColumnFixup: removed 0 duplicate FoodRestriction column(s), 0 stale caravan column(s); final layout has 33 columns
+[Assign Animal Food v1.6.4] PawnPolicyCompInjector: attached CompPawnFoodPolicies to 248 pawn defs
+[TrueTerrainColors v1.12.25] Loaded cached true colors for 433 terrain defs from file.
+[B++] Loaded successfully
+[CMColorCodedMoodBar] CMColorCodedMoodBar 1.6.4553.2 initialized
+[Keep Mortars Ready] Loaded.
+[NoMissingGeneIcons]: Fixed missing gene-graphics for 0 ChemicalDefs. 
+PickUpAndHaul v1.1.2¼ welcomes you to RimWorld with pointless logspam.
+checking WorkGiver_DoBill.StartOrResumeBillJob for other harmony patches
+could not find original method through ReflectedType or TypeByName(WorkGiver_DoBill), continuing
+checking Pawn.TickRare for other harmony patches
+TKS_PriorityTreatment: found other postfixes for method TickRare: RedMattis.ConvertRecruit
+checking Pawn_JobTracker.TryFindAndStartJob for other harmony patches
+could not find original method through ReflectedType or TypeByName(Pawn_JobTracker), continuing
+TKS_PriorityTreatment: harmony conflicts detected, please report mods if things are acting up
+TKS_PriorityTreatment: Patching finished
+QualityBuilder: JobDefOf.Deconstruct driverClass = JobDriver_Deconstruct
+[SomeThingsFloat]: Found 15 aquatic races: Duck, Hippo, Alligator, Bullfrog, ColossusToad, Flamingo, Heron, Swan, Walrus, SeaLion, Seal, HermitCrab, StoneCrab, SeaTurtle, Otter
+WealthCorrector initialized.
+[UseThisInstead]: Found 3 replacements
+[Simple FX: Splashes] The following terrains have been defined as being hard:
+ - rough-hewn vacstone
+ - rough vacstone
+ - rough-hewn marble
+ - rough marble
+ - rough-hewn slate
+ - rough slate
+ - rough-hewn limestone
+ - rough limestone
+ - rough-hewn granite
+ - rough granite
+ - rough-hewn sandstone
+ - rough sandstone
+ - ancient heavy bridge
+ - heavy bridge
+ - gravship substructure
+ - vacstone flagstone
+ - vacstone tile
+ - bioferrite plate
+ - hex tile
+ - totemic vacstone tile
+ - totemic marble tile
+ - totemic slate tile
+ - totemic limestone tile
+ - totemic granite tile
+ - totemic sandstone tile
+ - spikecore plates
+ - vacstone spikecore tile
+ - marble spikecore tile
+ - slate spikecore tile
+ - limestone spikecore tile
+ - granite spikecore tile
+ - sandstone spikecore tile
+ - morbid vacstone tile
+ - morbid marble tile
+ - morbid slate tile
+ - morbid limestone tile
+ - morbid granite tile
+ - morbid sandstone tile
+ - fine vacstone tile
+ - fine marble tile
+ - fine slate tile
+ - fine limestone tile
+ - fine granite tile
+ - fine sandstone tile
+ - broken asphalt
+ - marble flagstone
+ - slate flagstone
+ - limestone flagstone
+ - granite flagstone
+ - sandstone flagstone
+ - marble tile
+ - slate tile
+ - limestone tile
+ - granite tile
+ - sandstone tile
+ - sterile tile
+ - gold tile
+ - silver tile
+ - steel tile
+ - paved tile
+ - concrete
+Medical Tab :: Tag Mirrored is not associated with any pawnCapacity. This may be intentional. For modders; if the tag defName contains the capacity defName the two will be linked.
+[CaravanFoodPolicies] StartUp
+[Door Clearance] Cache built with a size of 9
+[Geological Landforms v1.7.12] Found landform data in the following mods: Geological Landforms, Biome Transitions
+[Geological Landforms v1.7.12] Loaded 45 landforms of which 0 are edited and 0 are custom.
+[LunarFramework v1.1.17] Processed 9 Harmony patches in 2116 ms.
+Unloading 5 Unused Serialized files (Serialized files now loaded: 10)
+MVCF successfully applied 0 patches
+OnLevelWasLoaded was found on ModInitializerComponent
+This message has been deprecated and will be removed in a later version of Unity.
+Add a delegate to SceneManager.sceneLoaded instead to get notifications after scene loading has completed
+Unloading 192 unused Assets to reduce memory usage. Loaded Objects now: 40392.
+Total: 338.734900 ms (FindLiveObjects: 2.444600 ms CreateObjectMapping: 2.511200 ms MarkObjects: 333.152500 ms  DeleteObjects: 0.626500 ms)
+
+[AllowTool] Applied compatibility patch for "Pick Up And Haul"
+Loading asset bundle MuzzleFlash.shaders-windows
+Loaded shader Unlit/AnimatedAdditiveInstanced
+[Muzzle Flash] Shader loaded from MuzzleFlash: Unlit/AnimatedAdditiveInstanced
+[ShowModUpdates]: Found latest save, test.rws
+[ShowModUpdates]: Last save writetime, 6/24/2026 12:52:51 AM
+[ShowModUpdates]: Found no mod-updates since save was made at 26-06-24 00:52:51
+Tried loading mod with the same packageId multiple times: Fluffy.Pharmacist. Ignoring the duplicates.
+E:\SteamLibrary\steamapps\workshop\content\294100\3256204706
+E:\SteamLibrary\steamapps\workshop\content\294100\3527418098
+More than one value for a same version of List`1 named modDependenciesByVersion
+Tried loading mod with the same packageId multiple times: Fluffy.Pharmacist. Ignoring the duplicates.
+E:\SteamLibrary\steamapps\workshop\content\294100\2880823401
+E:\SteamLibrary\steamapps\workshop\content\294100\3527418098
+Tried loading mod with the same packageId multiple times: rimfridge.kv.rw. Ignoring the duplicates.
+E:\SteamLibrary\steamapps\workshop\content\294100\2878183338
+E:\SteamLibrary\steamapps\workshop\content\294100\2898411376
+Tried loading mod with the same packageId multiple times: kikohi.ColoredDeepResources. Ignoring the duplicates.
+E:\SteamLibrary\steamapps\workshop\content\294100\2791102835
+E:\SteamLibrary\steamapps\workshop\content\294100\3203269467
+Tried loading mod with the same packageId multiple times: kikohi.whatsforsale. Ignoring the duplicates.
+E:\SteamLibrary\steamapps\workshop\content\294100\2396808851
+E:\SteamLibrary\steamapps\workshop\content\294100\3203277064
+Tried loading mod with the same packageId multiple times: hatti.qualitybuilder. Ignoring the duplicates.
+E:\SteamLibrary\steamapps\workshop\content\294100\754637870
+E:\SteamLibrary\steamapps\workshop\content\294100\3512466087
+Tried loading mod with the same packageId multiple times: Fluffy.WorkTab. Ignoring the duplicates.
+E:\SteamLibrary\steamapps\workshop\content\294100\725219116
+E:\SteamLibrary\steamapps\workshop\content\294100\3453549086
+[NoVersionWarning]: Updated the version tag for the following mods:
+[GMT] Trading Spot
+Better Vanilla Masking
+Medical Tab - Forked
+Animal Tab
+PriorityClean
+Combat Extended Aimbot
+ETRT: Medicine Production
+Unloading 2 Unused Serialized files (Serialized files now loaded: 11)
+Unloading 3 unused Assets to reduce memory usage. Loaded Objects now: 40596.
+Total: 313.792600 ms (FindLiveObjects: 2.579100 ms CreateObjectMapping: 2.594400 ms MarkObjects: 308.502900 ms  DeleteObjects: 0.116000 ms)
+
+Unloading 3 Unused Serialized files (Serialized files now loaded: 11)
+[PhysX] Initialized MultithreadedTaskDispatcher with 12 workers.
+UnloadTime: 1.676700 ms
+QualityBuilder added property to '119' things
+Unloading 2 unused Assets to reduce memory usage. Loaded Objects now: 40661.
+Total: 351.589100 ms (FindLiveObjects: 2.350000 ms CreateObjectMapping: 2.473000 ms MarkObjects: 346.685000 ms  DeleteObjects: 0.080600 ms)
+
+Loading game from file test with mods:
+  - brrainz.harmony
+  - Ludeon.RimWorld
+  - Ludeon.RimWorld.Royalty
+  - Ludeon.RimWorld.Ideology
+  - Ludeon.RimWorld.Biotech
+  - Ludeon.RimWorld.Anomaly
+  - Ludeon.RimWorld.Odyssey
+  - PhantomOfAres.RimworldArchipelago
+  - Arylice.Rimworld.AutomaticStumpChopping
+  - OskarPotocki.VanillaFactionsExpanded.Core
+  - GoGaTio.MechanoidUpgrades
+  - GoGaTio.MechanoidUpgrades.Anomaly
+  - VanillaExpanded.VCEF
+  - ReGrowth.BOTR.Core
+  - FrozenSnowFox.GrowableGrass
+  - rimfridge.kv.rw
+  - FrozenSnowFox.NoDefaultShelfStorage
+  - LimeTreeSnake.Maintenance
+  - UnlimitedHugs.HugsLib
+  - UnlimitedHugs.AllowTool
+  - brrainz.achtung
+  - seekiworksmod.no17
+  - Ryflamer.NoRockets (incompatible version)
+  - swablu.ambience
+  - Mlie.AskBeforeEnter
+  - Oblitus.AnimalsLogic
+  - nercury.AssignAnimalFood
+  - Fluffy.AnimalTab
+  - Linnun.AutoCastSpecialistCommands
+  - Mehni.Numbers
+  - Nibato.AutoExtractGenes
+  - Mersid.BackupPowerUpdated
+  - falconne.BWM
+  - m00nl1ght.GeologicalLandforms
+  - m00nl1ght.GeologicalLandforms.BiomeTransitions
+  - olli.butterplusplus
+  - CoolNether123.ChronosPointer
+  - CrashM.ColorCodedMoodBar.11
+  - Jaxe.Collapser
+  - ilyvion.laboratory
+  - ilyvion.colonymanagerredux
+  - kikohi.ColoredDeepResources
+  - Mlie.CombatTraining
+  - BattyVanthe.ConcertsForAll
+  - kathanon.FloatSubMenu
+  - kathanon.CraftWithColor
+  - Hawkwood.CultureStellic
+  - vat.epoeforked
+  - Troopersmith1.DeathRattle
+  - det.stoneborn
+  - aRandomKiwi.DownForMe
+  - Dubwise.DubsBreakMod
+  - GonDragon.ElectricGrid
+  - Vambypants111.EpicHRivers
+  - vat.epoeforkedroyalty
+  - Linnun.KeepConverting
+  - avilmask.CommonSense
+  - telardo.DragSelect
+  - Dubwise.DubsMintMenus
+  - Hawkwood.FloorsAreAlmostWorthless
+  - Aelanna.GetOutOfMyChair
+  - avilmask.GrazingLands
+  - automatic.gunplay
+  - Jaxe.Bubbles
+  - Kota.InventoryTab
+  - keepmortarsready.1trickPwnyta
+  - Krafs.LevelUp
+  - juanlopez2008.LightsOut
+  - Witek.MechsCanHaulToCharger
+  - Heremeus.MedicalDissection
+  - dd.unofficial.notfood.MendAndRecycle
+  - IssacZhuang.MuzzleFlash
+  - TheVillageGuy.NoDropCenterDropRaids.1
+  - Mlie.NoMissingGeneIcons
+  - Mlie.NoVersionWarning
+  - mzmyyds.NotOnPurpose
+  - DarthSergeant.NurseJob
+  - PureMJ.MjRimMods.NutrientPasteDispenserCommand
+  - Kpeti.Painkiller
+  - Fluffy.Pharmacist
+  - Mehni.PickUpAndHaul
+  - tk421storm.PriorityTreatmentRessurected
+  - hatti.qualitybuilder
+  - Ogliss.TheWhiteCrayon.Quarry
+  - longwater.smartstockpilecreation
+  - rimworld.randomcoughdrop.geneassistant
+  - brrainz.rangefinder
+  - Mlie.RecipeIcons
+  - Mlie.ResearchTree
+  - Jaxe.RimHUD
+  - telardo.RomanceOnTheRim
+  - ryder.SatisfiedStorage
+  - Mlie.ScrollableGenelist (incompatible version)
+  - MemeGoddess.SearchAndDestroy
+  - BP.ShowBuildableMaterialCount
+  - Mlie.ShowModUpdates
+  - Mlie.ShowModDesignators
+  - sarg.smartspeed
+  - denev.SmartTurretCovering
+  - dhultgren.smarterconstruction
+  - Mlie.SmarterDeconstructionAndMining
+  - weilbyte.snapout
+  - Mlie.SomeThingsFloat
+  - JPT.speakup
+  - DarkShadow44.SurgeryImproved
+  - balistafreak.StopDropAndRoll
+  - smashphil.dropspot
+  - CarnySenpai.TraitRarityColors
+  - Mlie.UseThisInstead
+  - vanillaracesexpanded.customicons
+  - vanillaracesexpanded.fungoid
+  - vanillaracesexpanded.genie
+  - vanillaracesexpanded.highmate
+  - vanillaracesexpanded.hussar
+  - vanillaracesexpanded.phytokin
+  - vanillaracesexpanded.pigskin
+  - vanillaracesexpanded.sanguophage
+  - vanillaracesexpanded.saurid
+  - vanillaracesexpanded.waster
+  - Mlie.WeHadATrader
+  - cn.zhuzijun.WealthCorrector
+  - Tixiv.WhoShotMyLegOff
+  - RedMattis.BetterConversion
+  - cedaro.worldpawncleaner
+  - com.yayo.yayoAni.continued
+  - sjaak31367.ZoologicalOrbitalTraders
+  - Side1iner.FiveSecondRuleContinued
+  - theeyeofbrows.fluffybreakdowns
+  - Owlchemist.PowerTab.kotobike
+  - avilmask.NonUnoPinata
+  - DawnsGlow.qualcolor
+  - densevoid.peerpressure
+  - Memegoddess.SmartMedicine
+  - duz.almosttherefork
+  - Defi.AutoCutBlight
+  - Mlie.DressForTheWeather
+  - MemeGoddess.TDPack
+  - Memegoddess.TDFindLib
+  - Memegoddess.TDSBugFixes
+  - Memegoddess.ThickArmor
+  - Memegoddess.UseBedrolls
+  - VanillaExpanded.BaseGeneration
+  - Memegoddess.ReplaceStuff
+  - Memegoddess.CtrlF
+  - Memegoddess.EverybodyGetsOne
+  - Memegoddess.BuildFromInventory
+  - Memegoddess.CustomAlerts
+  - Memegoddess.MealsOnWheels
+  - Memegoddess.StockpileRanking
+  - Fluffy.WorkTab
+  - jungooji.WhatIsMyPurpose
+  - Haecriver.InjuredCarry
+  - Owlchemist.SimpleFX.Smoke2
+  - Owlchemist.SimpleFX.Splashes
+  - Atlas.SimpleFX.Vapor.Revaporized
+  - TheLordDrake.RoomFood
+  - MajorMajor.DispenserProductionFix (incompatible version)
+  - tofudriver.MedicalTabForked
+  - Mlie.BrrandPhew
+  - aeroux.CaravanFoodPolicies
+  - Kopp.CaravanFormationImprovements
+  - kikohi.whatsforsale
+  - Inglix.FasterBiosculptingPod
+  - Owlchemist.DoorClearance
+  - PureMJ.MjRimMods.WhileYouAreNearby
+  - zsbk.patch16.whileyoureup
+[Simple FX: Splashes] Splash grid build with 702 cells.
+[Yayo's Animation] GC : animation data count [0 -> 0]
+[ShowModUpdates]: Last save writetime, 6/24/2026 12:52:51 AM
+[ShowModUpdates]: Found no mod-updates since save was made at 26-06-24 00:52:51
+Unloading 0 Unused Serialized files (Serialized files now loaded: 11)
+Unloading 1 unused Assets to reduce memory usage. Loaded Objects now: 47026.
+Total: 373.418200 ms (FindLiveObjects: 3.744700 ms CreateObjectMapping: 3.096200 ms MarkObjects: 366.478100 ms  DeleteObjects: 0.099000 ms)
+
+QualityBuilder added to orders category.
+[Colony Manager Redux] No power job found, creating a new one. This is expected if you just researched Power Management.
+Unloading 1 Unused Serialized files (Serialized files now loaded: 11)
+Unloading 0 unused Assets to reduce memory usage. Loaded Objects now: 42104.
+Total: 365.951700 ms (FindLiveObjects: 3.494800 ms CreateObjectMapping: 2.862100 ms MarkObjects: 359.509800 ms  DeleteObjects: 0.085000 ms)
+
+Unloading 2 Unused Serialized files (Serialized files now loaded: 11)
+[PhysX] Initialized MultithreadedTaskDispatcher with 12 workers.
+UnloadTime: 0.484400 ms
+QualityBuilder added property to '0' things
+Unloading 3 unused Assets to reduce memory usage. Loaded Objects now: 42089.
+Total: 338.684800 ms (FindLiveObjects: 2.926800 ms CreateObjectMapping: 2.804800 ms MarkObjects: 332.845400 ms  DeleteObjects: 0.107700 ms)
+
+Loading game from file The Goba Tribe with mods:
+  - brrainz.harmony
+  - Ludeon.RimWorld
+  - Ludeon.RimWorld.Royalty
+  - Ludeon.RimWorld.Ideology
+  - Ludeon.RimWorld.Biotech
+  - Ludeon.RimWorld.Anomaly
+  - Ludeon.RimWorld.Odyssey
+  - PhantomOfAres.RimworldArchipelago
+  - Arylice.Rimworld.AutomaticStumpChopping
+  - OskarPotocki.VanillaFactionsExpanded.Core
+  - GoGaTio.MechanoidUpgrades
+  - GoGaTio.MechanoidUpgrades.Anomaly
+  - VanillaExpanded.VCEF
+  - ReGrowth.BOTR.Core
+  - FrozenSnowFox.GrowableGrass
+  - rimfridge.kv.rw
+  - FrozenSnowFox.NoDefaultShelfStorage
+  - LimeTreeSnake.Maintenance
+  - UnlimitedHugs.HugsLib
+  - UnlimitedHugs.AllowTool
+  - brrainz.achtung
+  - seekiworksmod.no17
+  - Ryflamer.NoRockets (incompatible version)
+  - swablu.ambience
+  - Mlie.AskBeforeEnter
+  - Oblitus.AnimalsLogic
+  - nercury.AssignAnimalFood
+  - Fluffy.AnimalTab
+  - Linnun.AutoCastSpecialistCommands
+  - Mehni.Numbers
+  - Nibato.AutoExtractGenes
+  - Mersid.BackupPowerUpdated
+  - falconne.BWM
+  - m00nl1ght.GeologicalLandforms
+  - m00nl1ght.GeologicalLandforms.BiomeTransitions
+  - olli.butterplusplus
+  - CoolNether123.ChronosPointer
+  - CrashM.ColorCodedMoodBar.11
+  - Jaxe.Collapser
+  - ilyvion.laboratory
+  - ilyvion.colonymanagerredux
+  - kikohi.ColoredDeepResources
+  - Mlie.CombatTraining
+  - BattyVanthe.ConcertsForAll
+  - kathanon.FloatSubMenu
+  - kathanon.CraftWithColor
+  - Hawkwood.CultureStellic
+  - vat.epoeforked
+  - Troopersmith1.DeathRattle
+  - det.stoneborn
+  - aRandomKiwi.DownForMe
+  - Dubwise.DubsBreakMod
+  - GonDragon.ElectricGrid
+  - Vambypants111.EpicHRivers
+  - vat.epoeforkedroyalty
+  - Linnun.KeepConverting
+  - avilmask.CommonSense
+  - telardo.DragSelect
+  - Dubwise.DubsMintMenus
+  - Hawkwood.FloorsAreAlmostWorthless
+  - Aelanna.GetOutOfMyChair
+  - avilmask.GrazingLands
+  - automatic.gunplay
+  - Jaxe.Bubbles
+  - Kota.InventoryTab
+  - keepmortarsready.1trickPwnyta
+  - Krafs.LevelUp
+  - juanlopez2008.LightsOut
+  - Witek.MechsCanHaulToCharger
+  - Heremeus.MedicalDissection
+  - dd.unofficial.notfood.MendAndRecycle
+  - IssacZhuang.MuzzleFlash
+  - TheVillageGuy.NoDropCenterDropRaids.1
+  - Mlie.NoMissingGeneIcons
+  - Mlie.NoVersionWarning
+  - mzmyyds.NotOnPurpose
+  - DarthSergeant.NurseJob
+  - PureMJ.MjRimMods.NutrientPasteDispenserCommand
+  - Kpeti.Painkiller
+  - Fluffy.Pharmacist
+  - Mehni.PickUpAndHaul
+  - tk421storm.PriorityTreatmentRessurected
+  - hatti.qualitybuilder
+  - Ogliss.TheWhiteCrayon.Quarry
+  - longwater.smartstockpilecreation
+  - rimworld.randomcoughdrop.geneassistant
+  - brrainz.rangefinder
+  - Mlie.RecipeIcons
+  - Mlie.ResearchTree
+  - Jaxe.RimHUD
+  - telardo.RomanceOnTheRim
+  - ryder.SatisfiedStorage
+  - Mlie.ScrollableGenelist (incompatible version)
+  - MemeGoddess.SearchAndDestroy
+  - BP.ShowBuildableMaterialCount
+  - Mlie.ShowModUpdates
+  - Mlie.ShowModDesignators
+  - sarg.smartspeed
+  - denev.SmartTurretCovering
+  - dhultgren.smarterconstruction
+  - Mlie.SmarterDeconstructionAndMining
+  - weilbyte.snapout
+  - Mlie.SomeThingsFloat
+  - JPT.speakup
+  - DarkShadow44.SurgeryImproved
+  - balistafreak.StopDropAndRoll
+  - smashphil.dropspot
+  - CarnySenpai.TraitRarityColors
+  - Mlie.UseThisInstead
+  - vanillaracesexpanded.customicons
+  - vanillaracesexpanded.fungoid
+  - vanillaracesexpanded.genie
+  - vanillaracesexpanded.highmate
+  - vanillaracesexpanded.hussar
+  - vanillaracesexpanded.phytokin
+  - vanillaracesexpanded.pigskin
+  - vanillaracesexpanded.sanguophage
+  - vanillaracesexpanded.saurid
+  - vanillaracesexpanded.waster
+  - Mlie.WeHadATrader
+  - cn.zhuzijun.WealthCorrector
+  - Tixiv.WhoShotMyLegOff
+  - RedMattis.BetterConversion
+  - cedaro.worldpawncleaner
+  - com.yayo.yayoAni.continued
+  - sjaak31367.ZoologicalOrbitalTraders
+  - Side1iner.FiveSecondRuleContinued
+  - theeyeofbrows.fluffybreakdowns
+  - Owlchemist.PowerTab.kotobike
+  - avilmask.NonUnoPinata
+  - DawnsGlow.qualcolor
+  - densevoid.peerpressure
+  - Memegoddess.SmartMedicine
+  - duz.almosttherefork
+  - Defi.AutoCutBlight
+  - Mlie.DressForTheWeather
+  - MemeGoddess.TDPack
+  - Memegoddess.TDFindLib
+  - Memegoddess.TDSBugFixes
+  - Memegoddess.ThickArmor
+  - Memegoddess.UseBedrolls
+  - VanillaExpanded.BaseGeneration
+  - Memegoddess.ReplaceStuff
+  - Memegoddess.CtrlF
+  - Memegoddess.EverybodyGetsOne
+  - Memegoddess.BuildFromInventory
+  - Memegoddess.CustomAlerts
+  - Memegoddess.MealsOnWheels
+  - Memegoddess.StockpileRanking
+  - Fluffy.WorkTab
+  - jungooji.WhatIsMyPurpose
+  - Haecriver.InjuredCarry
+  - Owlchemist.SimpleFX.Smoke2
+  - Owlchemist.SimpleFX.Splashes
+  - Atlas.SimpleFX.Vapor.Revaporized
+  - TheLordDrake.RoomFood
+  - MajorMajor.DispenserProductionFix (incompatible version)
+  - tofudriver.MedicalTabForked
+  - Mlie.BrrandPhew
+  - aeroux.CaravanFoodPolicies
+  - Kopp.CaravanFormationImprovements
+  - kikohi.whatsforsale
+  - Inglix.FasterBiosculptingPod
+  - Owlchemist.DoorClearance
+  - PureMJ.MjRimMods.WhileYouAreNearby
+  - zsbk.patch16.whileyoureup
+[Simple FX: Splashes] Splash grid build with 198 cells.
+Graphics device is null.
+Crash!!!
+SymInit: Symbol-SearchPath: '.;E:\SteamLibrary\steamapps\common\RimWorld;E:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/Plugins\x86_64;E:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/Plugins;E:\SteamLibrary\steamapps\common\RimWorld;C:\WINDOWS;C:\WINDOWS\system32;', symOptions: 534, UserName: 'fabri'
+OS-Version: 10.0.0
+E:\SteamLibrary\steamapps\common\RimWorld\RimWorldWin64.exe:RimWorldWin64.exe (00007FF747520000), size: 688128 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 2022.3.35.4614
+C:\WINDOWS\SYSTEM32\ntdll.dll:ntdll.dll (00007FFABEED0000), size: 2068480 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.19041.7291
+C:\WINDOWS\System32\KERNEL32.DLL:KERNEL32.DLL (00007FFABD3E0000), size: 794624 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.19041.7291
+C:\WINDOWS\System32\KERNELBASE.dll:KERNELBASE.dll (00007FFABC8F0000), size: 3108864 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.19041.7417
+E:\SteamLibrary\steamapps\common\RimWorld\UnityPlayer.dll:UnityPlayer.dll (00007FF9E6DB0000), size: 31911936 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 2022.3.35.4614
+C:\WINDOWS\System32\USER32.dll:USER32.dll (00007FFABCF70000), size: 1691648 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.19041.6926
+C:\WINDOWS\System32\win32u.dll:win32u.dll (00007FFABC6B0000), size: 139264 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.19041.7417
+C:\WINDOWS\System32\GDI32.dll:GDI32.dll (00007FFABD280000), size: 176128 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.19041.7417
+C:\WINDOWS\System32\gdi32full.dll:gdi32full.dll (00007FFABCCF0000), size: 1155072 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.19041.7417
+C:\WINDOWS\System32\msvcp_win.dll:msvcp_win.dll (00007FFABC540000), size: 643072 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.19041.7181
+C:\WINDOWS\System32\ucrtbase.dll:ucrtbase.dll (00007FFABCBF0000), size: 1048576 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.19041.7181
+C:\WINDOWS\System32\ole32.dll:ole32.dll (00007FFABD910000), size: 1224704 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.19041.7181
+C:\WINDOWS\System32\RPCRT4.dll:RPCRT4.dll (00007FFABD2B0000), size: 1204224 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.19041.7417
+C:\WINDOWS\System32\combase.dll:combase.dll (00007FFABD4B0000), size: 3485696 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.19041.7181
+C:\WINDOWS\System32\SHLWAPI.dll:SHLWAPI.dll (00007FFABDCC0000), size: 372736 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.19041.6926
+C:\WINDOWS\System32\msvcrt.dll:msvcrt.dll (00007FFABCED0000), size: 647168 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 7.0.19041.7181
+C:\WINDOWS\System32\SETUPAPI.dll:SETUPAPI.dll (00007FFABE790000), size: 4653056 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.19041.5794
+C:\WINDOWS\System32\cfgmgr32.dll:cfgmgr32.dll (00007FFABC5E0000), size: 319488 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.19041.3996
+C:\WINDOWS\SYSTEM32\VERSION.dll:VERSION.dll (00007FFAB5420000), size: 40960 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.19041.3636
+C:\WINDOWS\System32\bcrypt.dll:bcrypt.dll (00007FFABCE10000), size: 159744 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.19041.7181
+C:\WINDOWS\System32\ADVAPI32.dll:ADVAPI32.dll (00007FFABDB60000), size: 724992 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.19041.6328
+C:\WINDOWS\System32\sechost.dll:sechost.dll (00007FFABDC20000), size: 651264 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.19041.7181
+C:\WINDOWS\System32\SHELL32.dll:SHELL32.dll (00007FFABE010000), size: 7802880 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.19041.7417
+C:\WINDOWS\System32\OLEAUT32.dll:OLEAUT32.dll (00007FFABEDB0000), size: 876544 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.19041.7417
+C:\WINDOWS\System32\IMM32.dll:IMM32.dll (00007FFABD8E0000), size: 192512 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.19041.6157
+C:\WINDOWS\System32\CRYPT32.dll:CRYPT32.dll (00007FFABC790000), size: 1429504 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.19041.6157
+C:\WINDOWS\System32\WS2_32.dll:WS2_32.dll (00007FFABDD90000), size: 438272 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.19041.7181
+C:\WINDOWS\SYSTEM32\WINMM.dll:WINMM.dll (00007FFAAFB50000), size: 159744 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.19041.3636
+C:\WINDOWS\SYSTEM32\OPENGL32.dll:OPENGL32.dll (00007FFAB5260000), size: 1212416 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.19041.5794
+C:\WINDOWS\SYSTEM32\WINHTTP.dll:WINHTTP.dll (00007FFAB3FC0000), size: 1089536 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.19041.5794
+C:\WINDOWS\SYSTEM32\HID.DLL:HID.DLL (00007FFABAD40000), size: 53248 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.19041.3636
+C:\WINDOWS\SYSTEM32\dwmapi.dll:dwmapi.dll (00007FFABA1B0000), size: 188416 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.19041.7417
+C:\WINDOWS\SYSTEM32\GLU32.dll:GLU32.dll (00007FFAB8E00000), size: 180224 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.19041.3636
+D:\Program Files (x86)\Steam2\gameoverlayrenderer64.dll:gameoverlayrenderer64.dll (00007FF9FB580000), size: 1789952 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.76.72.86
+C:\WINDOWS\System32\PSAPI.DLL:PSAPI.DLL (00007FFABDFA0000), size: 32768 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.19041.3636
+C:\WINDOWS\SYSTEM32\kernel.appcore.dll:kernel.appcore.dll (00007FFABA3E0000), size: 73728 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.19041.3758
+C:\WINDOWS\System32\bcryptPrimitives.dll:bcryptPrimitives.dll (00007FFABCE40000), size: 532480 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.19041.7181
+C:\WINDOWS\system32\uxtheme.dll:uxtheme.dll (00007FFAB9EA0000), size: 647168 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.19041.5794
+E:\Program Files (x86)\RivaTuner Statistics Server\RTSSHooks64.dll:RTSSHooks64.dll (0000000180000000), size: 55263232 (result: 0), SymType: '-deferred-', PDB: ''
+C:\WINDOWS\System32\shcore.dll:shcore.dll (00007FFABDE00000), size: 708608 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.19041.7181
+C:\WINDOWS\SYSTEM32\windows.storage.dll:windows.storage.dll (00000160949C0000), size: 8019968 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.19041.7417
+C:\WINDOWS\SYSTEM32\Wldp.dll:Wldp.dll (00007FFABBF60000), size: 176128 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.19041.7291
+C:\WINDOWS\SYSTEM32\profapi.dll:profapi.dll (00007FFABC460000), size: 147456 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.19041.6033
+E:\SteamLibrary\steamapps\common\RimWorld\MonoBleedingEdge\EmbedRuntime\mono-2.0-bdwgc.dll:mono-2.0-bdwgc.dll (00007FF9E6350000), size: 10825728 (result: 0), SymType: '-deferred-', PDB: ''
+C:\WINDOWS\SYSTEM32\iphlpapi.dll:iphlpapi.dll (00007FFABB8E0000), size: 241664 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.19041.7291
+C:\WINDOWS\System32\MSCTF.dll:MSCTF.dll (00007FFABDA40000), size: 1138688 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.19041.7417
+C:\WINDOWS\SYSTEM32\d3d11.dll:d3d11.dll (00007FFAB6D10000), size: 2506752 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.19041.5794
+C:\WINDOWS\SYSTEM32\dxgi.dll:dxgi.dll (00007FFABAD50000), size: 1007616 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.19041.5794
+C:\WINDOWS\System32\DriverStore\FileRepository\nv_dispig.inf_amd64_0afec3f2050014a0\nvldumdx.dll:nvldumdx.dll (00007FFAAEE40000), size: 790528 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 32.0.15.6094
+C:\WINDOWS\SYSTEM32\msasn1.dll:msasn1.dll (00007FFABC0F0000), size: 73728 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.19041.7181
+C:\WINDOWS\SYSTEM32\cryptnet.dll:cryptnet.dll (00007FFAB46A0000), size: 200704 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.19041.3636
+C:\WINDOWS\SYSTEM32\cryptbase.dll:cryptbase.dll (00007FFABBE20000), size: 49152 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.19041.7181
+C:\WINDOWS\SYSTEM32\drvstore.dll:drvstore.dll (00007FFAB4550000), size: 1343488 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.19041.7417
+C:\WINDOWS\SYSTEM32\devobj.dll:devobj.dll (00007FFABC2C0000), size: 208896 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.19041.5794
+C:\WINDOWS\System32\wintrust.dll:wintrust.dll (00007FFABC630000), size: 471040 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.19041.6456
+C:\WINDOWS\System32\imagehlp.dll:imagehlp.dll (00007FFABD810000), size: 118784 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.19041.3636
+C:\WINDOWS\SYSTEM32\CRYPTSP.dll:CRYPTSP.dll (00007FFABBE30000), size: 98304 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.19041.7181
+C:\WINDOWS\system32\rsaenh.dll:rsaenh.dll (00007FFABB500000), size: 229376 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.19041.6093
+C:\WINDOWS\System32\DriverStore\FileRepository\nv_dispig.inf_amd64_0afec3f2050014a0\nvgpucomp64.dll:nvgpucomp64.dll (00007FFAAA1B0000), size: 33480704 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 32.0.15.6094
+C:\WINDOWS\System32\DriverStore\FileRepository\nv_dispig.inf_amd64_0afec3f2050014a0\Display.NvContainer\NvMessageBus.dll:NvMessageBus.dll (00007FFAA7B30000), size: 3506176 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 3.12.3354.5005
+C:\WINDOWS\System32\DriverStore\FileRepository\nv_dispig.inf_amd64_0afec3f2050014a0\nvwgf2umx.dll:nvwgf2umx.dll (00007FFAA3070000), size: 68272128 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 32.0.15.6094
+C:\WINDOWS\SYSTEM32\powrprof.dll:powrprof.dll (00007FFABBA50000), size: 307200 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.19041.3636
+C:\WINDOWS\SYSTEM32\UMPDC.dll:UMPDC.dll (00007FFABB8C0000), size: 73728 (result: 0), SymType: '-deferred-', PDB: ''
+C:\WINDOWS\system32\nvspcap64.dll:nvspcap64.dll (00007FFA7E500000), size: 2949120 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 3.28.0.417
+C:\WINDOWS\SYSTEM32\ntmarta.dll:ntmarta.dll (00007FFABB750000), size: 208896 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.19041.3636
+C:\WINDOWS\SYSTEM32\dxcore.dll:dxcore.dll (00007FFAB1880000), size: 241664 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.19041.5794
+C:\WINDOWS\System32\DriverStore\FileRepository\nv_dispig.inf_amd64_0afec3f2050014a0\nvppex.dll:nvppex.dll (00007FFA7E140000), size: 1396736 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 32.0.15.6094
+C:\WINDOWS\System32\clbcatq.dll:clbcatq.dll (00007FFABD830000), size: 692224 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 2001.12.10941.16384
+C:\WINDOWS\system32\wbem\wbemprox.dll:wbemprox.dll (00007FFAB27B0000), size: 69632 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.19041.4474
+C:\WINDOWS\SYSTEM32\wbemcomn.dll:wbemcomn.dll (00007FFAB22A0000), size: 589824 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.19041.5794
+C:\WINDOWS\system32\wbem\wbemsvc.dll:wbemsvc.dll (00007FFAAEE20000), size: 81920 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.19041.4474
+C:\WINDOWS\system32\wbem\fastprox.dll:fastprox.dll (00007FFAAF2E0000), size: 1097728 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.19041.5794
+C:\WINDOWS\SYSTEM32\amsi.dll:amsi.dll (00007FFAAC400000), size: 126976 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.19041.4355
+C:\WINDOWS\SYSTEM32\USERENV.dll:USERENV.dll (00007FFABC3E0000), size: 188416 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.19041.5794
+C:\ProgramData\Microsoft\Windows Defender\Platform\4.18.26050.15-0\MpOav.dll:MpOav.dll (00007FFAAC350000), size: 675840 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 4.18.26050.15
+C:\WINDOWS\System32\MMDevApi.dll:MMDevApi.dll (00007FFAB5FF0000), size: 544768 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.19041.5915
+C:\WINDOWS\SYSTEM32\AUDIOSES.DLL:AUDIOSES.DLL (00007FFAB60D0000), size: 1576960 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.19041.5794
+C:\WINDOWS\SYSTEM32\resourcepolicyclient.dll:resourcepolicyclient.dll (00007FFAB9F80000), size: 81920 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.19041.4355
+E:\SteamLibrary\steamapps\common\RimWorld\RimWorldWin64_Data\Plugins\x86_64\lib_burst_generated.dll:lib_burst_generated.dll (00007FFAB87B0000), size: 126976 (result: 0), SymType: '-deferred-', PDB: ''
+C:\WINDOWS\SYSTEM32\xinput1_3.dll:xinput1_3.dll (0000000000400000), size: 122880 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 9.18.944.0
+C:\WINDOWS\SYSTEM32\dcomp.dll:dcomp.dll (00007FFAB7600000), size: 1982464 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.19041.7181
+C:\WINDOWS\SYSTEM32\textinputframework.dll:textinputframework.dll (00007FFA93840000), size: 1019904 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.19041.6926
+C:\WINDOWS\SYSTEM32\CoreUIComponents.dll:CoreUIComponents.dll (00007FFAB8380000), size: 3518464 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.19041.3636
+C:\WINDOWS\SYSTEM32\CoreMessaging.dll:CoreMessaging.dll (00007FFAB8830000), size: 991232 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.19041.7181
+C:\WINDOWS\SYSTEM32\wintypes.dll:wintypes.dll (00007FFAB8ED0000), size: 1404928 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.19041.7181
+E:\SteamLibrary\steamapps\common\RimWorld\RimWorldWin64_Data\Plugins\x86_64\steam_api64.dll:steam_api64.dll (00007FFAB8730000), size: 311296 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 6.91.21.57
+D:\Program Files (x86)\Steam2\steamclient64.dll:steamclient64.dll (00007FFA2D510000), size: 26595328 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.76.72.86
+D:\Program Files (x86)\Steam2\tier0_s64.dll:tier0_s64.dll (00007FFA69620000), size: 3203072 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.76.72.86
+D:\Program Files (x86)\Steam2\vstdlib_s64.dll:vstdlib_s64.dll (00007FFA69080000), size: 794624 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.76.72.86
+C:\WINDOWS\SYSTEM32\MSWSOCK.dll:MSWSOCK.dll (00007FFABBC40000), size: 434176 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.19041.5915
+C:\WINDOWS\SYSTEM32\Secur32.dll:Secur32.dll (00007FFAACC70000), size: 49152 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.19041.3636
+C:\WINDOWS\SYSTEM32\SSPICLI.DLL:SSPICLI.DLL (00007FFABC410000), size: 204800 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.19041.7181
+C:\Windows\System32\Windows.UI.dll:Windows.UI.dll (00007FFA92680000), size: 1314816 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.19041.7181
+C:\Windows\System32\InputHost.dll:InputHost.dll (00007FFA92E10000), size: 1384448 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.19041.7181
+C:\Windows\System32\WindowManagementAPI.dll:WindowManagementAPI.dll (00007FFAB3CE0000), size: 659456 (result: 0), SymType: '-deferred-', PDB: ''
+C:\WINDOWS\SYSTEM32\twinapi.appcore.dll:twinapi.appcore.dll (00007FFAB40D0000), size: 2109440 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.19041.7181
+C:\Windows\System32\PROPSYS.dll:PROPSYS.dll (00007FFAB9800000), size: 999424 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 7.0.19041.5794
+C:\WINDOWS\SYSTEM32\Msacm32.DLL:Msacm32.DLL (00007FFA84B20000), size: 122880 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.19041.1
+C:\WINDOWS\SYSTEM32\winmmbase.dll:winmmbase.dll (00007FFA7F600000), size: 155648 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.19041.1
+C:\Windows\System32\l3codeca.acm:l3codeca.acm (00007FFAA80B0000), size: 110592 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 1.9.0.401
+C:\WINDOWS\System32\NSI.dll:NSI.dll (00007FFABDEB0000), size: 32768 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.19041.7181
+C:\WINDOWS\SYSTEM32\dhcpcsvc6.DLL:dhcpcsvc6.DLL (00007FFAB5580000), size: 94208 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.19041.7417
+C:\WINDOWS\SYSTEM32\dhcpcsvc.DLL:dhcpcsvc.DLL (00007FFAB5560000), size: 122880 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.19041.7417
+C:\WINDOWS\SYSTEM32\DNSAPI.dll:DNSAPI.dll (00007FFABB920000), size: 831488 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.19041.7417
+C:\Windows\System32\rasadhlp.dll:rasadhlp.dll (00007FFAAEDC0000), size: 40960 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.19041.6926
+C:\WINDOWS\System32\fwpuclnt.dll:fwpuclnt.dll (00007FFAB26F0000), size: 524288 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.19041.7291
+C:\WINDOWS\SYSTEM32\gpapi.dll:gpapi.dll (00007FFABBCB0000), size: 143360 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.19041.7181
+C:\WINDOWS\system32\napinsp.dll:napinsp.dll (00007FFA90A40000), size: 94208 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.19041.3636
+C:\WINDOWS\system32\pnrpnsp.dll:pnrpnsp.dll (00007FFA90A90000), size: 110592 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.19041.3636
+C:\WINDOWS\system32\wshbth.dll:wshbth.dll (00007FFAB8D40000), size: 118784 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.19041.5848
+C:\WINDOWS\system32\NLAapi.dll:NLAapi.dll (00007FFAB7CD0000), size: 118784 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.19041.7058
+C:\WINDOWS\System32\winrnr.dll:winrnr.dll (00007FFA90A70000), size: 73728 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.19041.3636
+C:\WINDOWS\SYSTEM32\dbghelp.dll:dbghelp.dll (00007FFAAEF10000), size: 2101248 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.19041.5848
+
+========== OUTPUTTING STACK TRACE ==================
+
+0x00007FF9E7E442C1 (UnityPlayer) UnityMain
+0x00007FF9E7E44647 (UnityPlayer) UnityMain
+SymInit: Symbol-SearchPath: '.;E:\SteamLibrary\steamapps\common\RimWorld;E:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/Plugins\x86_64;E:/SteamLibrary/steamapps/common/RimWorld/RimWorldWin64_Data/Plugins;E:\SteamLibrary\steamapps\common\RimWorld;C:\WINDOWS;C:\WINDOWS\system32;', symOptions: 534, UserName: 'fabri'
+OS-Version: 10.0.0
+E:\SteamLibrary\steamapps\common\RimWorld\RimWorldWin64.exe:RimWorldWin64.exe (00007FF747520000), size: 688128 (result: 0), SymType: '-exported-', PDB: 'E:\SteamLibrary\steamapps\common\RimWorld\RimWorldWin64.exe', fileVersion: 2022.3.35.4614
+C:\WINDOWS\SYSTEM32\ntdll.dll:ntdll.dll (00007FFABEED0000), size: 2068480 (result: 0), SymType: '-exported-', PDB: 'C:\WINDOWS\SYSTEM32\ntdll.dll', fileVersion: 10.0.19041.7291
+C:\WINDOWS\System32\KERNEL32.DLL:KERNEL32.DLL (00007FFABD3E0000), size: 794624 (result: 0), SymType: '-exported-', PDB: 'C:\WINDOWS\System32\KERNEL32.DLL', fileVersion: 10.0.19041.7291
+C:\WINDOWS\System32\KERNELBASE.dll:KERNELBASE.dll (00007FFABC8F0000), size: 3108864 (result: 0), SymType: '-exported-', PDB: 'C:\WINDOWS\System32\KERNELBASE.dll', fileVersion: 10.0.19041.7417
+E:\SteamLibrary\steamapps\common\RimWorld\UnityPlayer.dll:UnityPlayer.dll (00007FF9E6DB0000), size: 31911936 (result: 0), SymType: '-exported-', PDB: 'E:\SteamLibrary\steamapps\common\RimWorld\UnityPlayer.dll', fileVersion: 2022.3.35.4614
+C:\WINDOWS\System32\USER32.dll:USER32.dll (00007FFABCF70000), size: 1691648 (result: 0), SymType: '-exported-', PDB: 'C:\WINDOWS\System32\USER32.dll', fileVersion: 10.0.19041.6926
+C:\WINDOWS\System32\win32u.dll:win32u.dll (00007FFABC6B0000), size: 139264 (result: 0), SymType: '-exported-', PDB: 'C:\WINDOWS\System32\win32u.dll', fileVersion: 10.0.19041.7417
+C:\WINDOWS\System32\GDI32.dll:GDI32.dll (00007FFABD280000), size: 176128 (result: 0), SymType: '-exported-', PDB: 'C:\WINDOWS\System32\GDI32.dll', fileVersion: 10.0.19041.7417
+C:\WINDOWS\System32\gdi32full.dll:gdi32full.dll (00007FFABCCF0000), size: 1155072 (result: 0), SymType: '-exported-', PDB: 'C:\WINDOWS\System32\gdi32full.dll', fileVersion: 10.0.19041.7417
+C:\WINDOWS\System32\msvcp_win.dll:msvcp_win.dll (00007FFABC540000), size: 643072 (result: 0), SymType: '-exported-', PDB: 'C:\WINDOWS\System32\msvcp_win.dll', fileVersion: 10.0.19041.7181
+C:\WINDOWS\System32\ucrtbase.dll:ucrtbase.dll (00007FFABCBF0000), size: 1048576 (result: 0), SymType: '-exported-', PDB: 'C:\WINDOWS\System32\ucrtbase.dll', fileVersion: 10.0.19041.7181
+C:\WINDOWS\System32\ole32.dll:ole32.dll (00007FFABD910000), size: 1224704 (result: 0), SymType: '-exported-', PDB: 'C:\WINDOWS\System32\ole32.dll', fileVersion: 10.0.19041.7181
+C:\WINDOWS\System32\RPCRT4.dll:RPCRT4.dll (00007FFABD2B0000), size: 1204224 (result: 0), SymType: '-exported-', PDB: 'C:\WINDOWS\System32\RPCRT4.dll', fileVersion: 10.0.19041.7417
+C:\WINDOWS\System32\combase.dll:combase.dll (00007FFABD4B0000), size: 3485696 (result: 0), SymType: '-exported-', PDB: 'C:\WINDOWS\System32\combase.dll', fileVersion: 10.0.19041.7181
+C:\WINDOWS\System32\SHLWAPI.dll:SHLWAPI.dll (00007FFABDCC0000), size: 372736 (result: 0), SymType: '-exported-', PDB: 'C:\WINDOWS\System32\SHLWAPI.dll', fileVersion: 10.0.19041.6926
+C:\WINDOWS\System32\msvcrt.dll:msvcrt.dll (00007FFABCED0000), size: 647168 (result: 0), SymType: '-exported-', PDB: 'C:\WINDOWS\System32\msvcrt.dll', fileVersion: 7.0.19041.7181
+C:\WINDOWS\System32\SETUPAPI.dll:SETUPAPI.dll (00007FFABE790000), size: 4653056 (result: 0), SymType: '-exported-', PDB: 'C:\WINDOWS\System32\SETUPAPI.dll', fileVersion: 10.0.19041.5794
+C:\WINDOWS\System32\cfgmgr32.dll:cfgmgr32.dll (00007FFABC5E0000), size: 319488 (result: 0), SymType: '-exported-', PDB: 'C:\WINDOWS\System32\cfgmgr32.dll', fileVersion: 10.0.19041.3996
+C:\WINDOWS\SYSTEM32\VERSION.dll:VERSION.dll (00007FFAB5420000), size: 40960 (result: 0), SymType: '-exported-', PDB: 'C:\WINDOWS\SYSTEM32\VERSION.dll', fileVersion: 10.0.19041.3636
+C:\WINDOWS\System32\bcrypt.dll:bcrypt.dll (00007FFABCE10000), size: 159744 (result: 0), SymType: '-exported-', PDB: 'C:\WINDOWS\System32\bcrypt.dll', fileVersion: 10.0.19041.7181
+C:\WINDOWS\System32\ADVAPI32.dll:ADVAPI32.dll (00007FFABDB60000), size: 724992 (result: 0), SymType: '-exported-', PDB: 'C:\WINDOWS\System32\ADVAPI32.dll', fileVersion: 10.0.19041.6328
+C:\WINDOWS\System32\sechost.dll:sechost.dll (00007FFABDC20000), size: 651264 (result: 0), SymType: '-exported-', PDB: 'C:\WINDOWS\System32\sechost.dll', fileVersion: 10.0.19041.7181
+C:\WINDOWS\System32\SHELL32.dll:SHELL32.dll (00007FFABE010000), size: 7802880 (result: 0), SymType: '-exported-', PDB: 'C:\WINDOWS\System32\SHELL32.dll', fileVersion: 10.0.19041.7417
+C:\WINDOWS\System32\OLEAUT32.dll:OLEAUT32.dll (00007FFABEDB0000), size: 876544 (result: 0), SymType: '-exported-', PDB: 'C:\WINDOWS\System32\OLEAUT32.dll', fileVersion: 10.0.19041.7417
+C:\WINDOWS\System32\IMM32.dll:IMM32.dll (00007FFABD8E0000), size: 192512 (result: 0), SymType: '-exported-', PDB: 'C:\WINDOWS\System32\IMM32.dll', fileVersion: 10.0.19041.6157
+C:\WINDOWS\System32\CRYPT32.dll:CRYPT32.dll (00007FFABC790000), size: 1429504 (result: 0), SymType: '-exported-', PDB: 'C:\WINDOWS\System32\CRYPT32.dll', fileVersion: 10.0.19041.6157
+C:\WINDOWS\System32\WS2_32.dll:WS2_32.dll (00007FFABDD90000), size: 438272 (result: 0), SymType: '-exported-', PDB: 'C:\WINDOWS\System32\WS2_32.dll', fileVersion: 10.0.19041.7181
+C:\WINDOWS\SYSTEM32\WINMM.dll:WINMM.dll (00007FFAAFB50000), size: 159744 (result: 0), SymType: '-exported-', PDB: 'C:\WINDOWS\SYSTEM32\WINMM.dll', fileVersion: 10.0.19041.3636
+C:\WINDOWS\SYSTEM32\OPENGL32.dll:OPENGL32.dll (00007FFAB5260000), size: 1212416 (result: 0), SymType: '-exported-', PDB: 'C:\WINDOWS\SYSTEM32\OPENGL32.dll', fileVersion: 10.0.19041.5794
+C:\WINDOWS\SYSTEM32\WINHTTP.dll:WINHTTP.dll (00007FFAB3FC0000), size: 1089536 (result: 0), SymType: '-exported-', PDB: 'C:\WINDOWS\SYSTEM32\WINHTTP.dll', fileVersion: 10.0.19041.5794
+C:\WINDOWS\SYSTEM32\HID.DLL:HID.DLL (00007FFABAD40000), size: 53248 (result: 0), SymType: '-exported-', PDB: 'C:\WINDOWS\SYSTEM32\HID.DLL', fileVersion: 10.0.19041.3636
+C:\WINDOWS\SYSTEM32\dwmapi.dll:dwmapi.dll (00007FFABA1B0000), size: 188416 (result: 0), SymType: '-exported-', PDB: 'C:\WINDOWS\SYSTEM32\dwmapi.dll', fileVersion: 10.0.19041.7417
+C:\WINDOWS\SYSTEM32\GLU32.dll:GLU32.dll (00007FFAB8E00000), size: 180224 (result: 0), SymType: '-exported-', PDB: 'C:\WINDOWS\SYSTEM32\GLU32.dll', fileVersion: 10.0.19041.3636
+D:\Program Files (x86)\Steam2\gameoverlayrenderer64.dll:gameoverlayrenderer64.dll (00007FF9FB580000), size: 1789952 (result: 0), SymType: '-exported-', PDB: 'D:\Program Files (x86)\Steam2\gameoverlayrenderer64.dll', fileVersion: 10.76.72.86
+C:\WINDOWS\System32\PSAPI.DLL:PSAPI.DLL (00007FFABDFA0000), size: 32768 (result: 0), SymType: '-exported-', PDB: 'C:\WINDOWS\System32\PSAPI.DLL', fileVersion: 10.0.19041.3636
+C:\WINDOWS\SYSTEM32\kernel.appcore.dll:kernel.appcore.dll (00007FFABA3E0000), size: 73728 (result: 0), SymType: '-exported-', PDB: 'C:\WINDOWS\SYSTEM32\kernel.appcore.dll', fileVersion: 10.0.19041.3758
+C:\WINDOWS\System32\bcryptPrimitives.dll:bcryptPrimitives.dll (00007FFABCE40000), size: 532480 (result: 0), SymType: '-exported-', PDB: 'C:\WINDOWS\System32\bcryptPrimitives.dll', fileVersion: 10.0.19041.7181
+C:\WINDOWS\system32\uxtheme.dll:uxtheme.dll (00007FFAB9EA0000), size: 647168 (result: 0), SymType: '-exported-', PDB: 'C:\WINDOWS\system32\uxtheme.dll', fileVersion: 10.0.19041.5794
+E:\Program Files (x86)\RivaTuner Statistics Server\RTSSHooks64.dll:RTSSHooks64.dll (0000000180000000), size: 55263232 (result: 0), SymType: '-exported-', PDB: 'E:\Program Files (x86)\RivaTuner Statistics Server\RTSSHooks64.dll'
+C:\WINDOWS\System32\shcore.dll:shcore.dll (00007FFABDE00000), size: 708608 (result: 0), SymType: '-exported-', PDB: 'C:\WINDOWS\System32\shcore.dll', fileVersion: 10.0.19041.7181
+C:\WINDOWS\SYSTEM32\windows.storage.dll:windows.storage.dll (00000160949C0000), size: 8019968 (result: 0), SymType: '-exported-', PDB: 'C:\WINDOWS\SYSTEM32\windows.storage.dll', fileVersion: 10.0.19041.7417
+C:\WINDOWS\SYSTEM32\Wldp.dll:Wldp.dll (00007FFABBF60000), size: 176128 (result: 0), SymType: '-exported-', PDB: 'C:\WINDOWS\SYSTEM32\Wldp.dll', fileVersion: 10.0.19041.7291
+C:\WINDOWS\SYSTEM32\profapi.dll:profapi.dll (00007FFABC460000), size: 147456 (result: 0), SymType: '-nosymbols-', PDB: 'C:\WINDOWS\SYSTEM32\profapi.dll', fileVersion: 10.0.19041.6033
+E:\SteamLibrary\steamapps\common\RimWorld\MonoBleedingEdge\EmbedRuntime\mono-2.0-bdwgc.dll:mono-2.0-bdwgc.dll (00007FF9E6350000), size: 10825728 (result: 0), SymType: '-exported-', PDB: 'E:\SteamLibrary\steamapps\common\RimWorld\MonoBleedingEdge\EmbedRuntime\mono-2.0-bdwgc.dll'
+C:\WINDOWS\SYSTEM32\iphlpapi.dll:iphlpapi.dll (00007FFABB8E0000), size: 241664 (result: 0), SymType: '-exported-', PDB: 'C:\WINDOWS\SYSTEM32\iphlpapi.dll', fileVersion: 10.0.19041.7291
+C:\WINDOWS\System32\MSCTF.dll:MSCTF.dll (00007FFABDA40000), size: 1138688 (result: 0), SymType: '-exported-', PDB: 'C:\WINDOWS\System32\MSCTF.dll', fileVersion: 10.0.19041.7417
+C:\WINDOWS\SYSTEM32\d3d11.dll:d3d11.dll (00007FFAB6D10000), size: 2506752 (result: 0), SymType: '-exported-', PDB: 'C:\WINDOWS\SYSTEM32\d3d11.dll', fileVersion: 10.0.19041.5794
+C:\WINDOWS\SYSTEM32\dxgi.dll:dxgi.dll (00007FFABAD50000), size: 1007616 (result: 0), SymType: '-exported-', PDB: 'C:\WINDOWS\SYSTEM32\dxgi.dll', fileVersion: 10.0.19041.5794
+C:\WINDOWS\System32\DriverStore\FileRepository\nv_dispig.inf_amd64_0afec3f2050014a0\nvldumdx.dll:nvldumdx.dll (00007FFAAEE40000), size: 790528 (result: 0), SymType: '-exported-', PDB: 'C:\WINDOWS\System32\DriverStore\FileRepository\nv_dispig.inf_amd64_0afec3f2050014a0\nvldumdx.dll', fileVersion: 32.0.15.6094
+C:\WINDOWS\SYSTEM32\msasn1.dll:msasn1.dll (00007FFABC0F0000), size: 73728 (result: 0), SymType: '-exported-', PDB: 'C:\WINDOWS\SYSTEM32\msasn1.dll', fileVersion: 10.0.19041.7181
+C:\WINDOWS\SYSTEM32\cryptnet.dll:cryptnet.dll (00007FFAB46A0000), size: 200704 (result: 0), SymType: '-exported-', PDB: 'C:\WINDOWS\SYSTEM32\cryptnet.dll', fileVersion: 10.0.19041.3636
+C:\WINDOWS\SYSTEM32\cryptbase.dll:cryptbase.dll (00007FFABBE20000), size: 49152 (result: 0), SymType: '-exported-', PDB: 'C:\WINDOWS\SYSTEM32\cryptbase.dll', fileVersion: 10.0.19041.7181
+C:\WINDOWS\SYSTEM32\drvstore.dll:drvstore.dll (00007FFAB4550000), size: 1343488 (result: 0), SymType: '-exported-', PDB: 'C:\WINDOWS\SYSTEM32\drvstore.dll', fileVersion: 10.0.19041.7417
+C:\WINDOWS\SYSTEM32\devobj.dll:devobj.dll (00007FFABC2C0000), size: 208896 (result: 0), SymType: '-exported-', PDB: 'C:\WINDOWS\SYSTEM32\devobj.dll', fileVersion: 10.0.19041.5794
+C:\WINDOWS\System32\wintrust.dll:wintrust.dll (00007FFABC630000), size: 471040 (result: 0), SymType: '-exported-', PDB: 'C:\WINDOWS\System32\wintrust.dll', fileVersion: 10.0.19041.6456
+C:\WINDOWS\System32\imagehlp.dll:imagehlp.dll (00007FFABD810000), size: 118784 (result: 0), SymType: '-exported-', PDB: 'C:\WINDOWS\System32\imagehlp.dll', fileVersion: 10.0.19041.3636
+C:\WINDOWS\SYSTEM32\CRYPTSP.dll:CRYPTSP.dll (00007FFABBE30000), size: 98304 (result: 0), SymType: '-exported-', PDB: 'C:\WINDOWS\SYSTEM32\CRYPTSP.dll', fileVersion: 10.0.19041.7181
+C:\WINDOWS\system32\rsaenh.dll:rsaenh.dll (00007FFABB500000), size: 229376 (result: 0), SymType: '-exported-', PDB: 'C:\WINDOWS\system32\rsaenh.dll', fileVersion: 10.0.19041.6093
+C:\WINDOWS\System32\DriverStore\FileRepository\nv_dispig.inf_amd64_0afec3f2050014a0\nvgpucomp64.dll:nvgpucomp64.dll (00007FFAAA1B0000), size: 33480704 (result: 0), SymType: '-exported-', PDB: 'C:\WINDOWS\System32\DriverStore\FileRepository\nv_dispig.inf_amd64_0afec3f2050014a0\nvgpucomp64.dll', fileVersion: 32.0.15.6094
+C:\WINDOWS\System32\DriverStore\FileRepository\nv_dispig.inf_amd64_0afec3f2050014a0\Display.NvContainer\NvMessageBus.dll:NvMessageBus.dll (00007FFAA7B30000), size: 3506176 (result: 0), SymType: '-exported-', PDB: 'C:\WINDOWS\System32\DriverStore\FileRepository\nv_dispig.inf_amd64_0afec3f2050014a0\Display.NvContainer\NvMessageBus.dll', fileVersion: 3.12.3354.5005
+C:\WINDOWS\System32\DriverStore\FileRepository\nv_dispig.inf_amd64_0afec3f2050014a0\nvwgf2umx.dll:nvwgf2umx.dll (00007FFAA3070000), size: 68272128 (result: 0), SymType: '-exported-', PDB: 'C:\WINDOWS\System32\DriverStore\FileRepository\nv_dispig.inf_amd64_0afec3f2050014a0\nvwgf2umx.dll', fileVersion: 32.0.15.6094
+C:\WINDOWS\SYSTEM32\powrprof.dll:powrprof.dll (00007FFABBA50000), size: 307200 (result: 0), SymType: '-exported-', PDB: 'C:\WINDOWS\SYSTEM32\powrprof.dll', fileVersion: 10.0.19041.3636
+C:\WINDOWS\SYSTEM32\UMPDC.dll:UMPDC.dll (00007FFABB8C0000), size: 73728 (result: 0), SymType: '-exported-', PDB: 'C:\WINDOWS\SYSTEM32\UMPDC.dll'
+C:\WINDOWS\system32\nvspcap64.dll:nvspcap64.dll (00007FFA7E500000), size: 2949120 (result: 0), SymType: '-exported-', PDB: 'C:\WINDOWS\system32\nvspcap64.dll', fileVersion: 3.28.0.417
+C:\WINDOWS\SYSTEM32\ntmarta.dll:ntmarta.dll (00007FFABB750000), size: 208896 (result: 0), SymType: '-exported-', PDB: 'C:\WINDOWS\SYSTEM32\ntmarta.dll', fileVersion: 10.0.19041.3636
+C:\WINDOWS\SYSTEM32\dxcore.dll:dxcore.dll (00007FFAB1880000), size: 241664 (result: 0), SymType: '-exported-', PDB: 'C:\WINDOWS\SYSTEM32\dxcore.dll', fileVersion: 10.0.19041.5794
+C:\WINDOWS\System32\DriverStore\FileRepository\nv_dispig.inf_amd64_0afec3f2050014a0\nvppex.dll:nvppex.dll (00007FFA7E140000), size: 1396736 (result: 0), SymType: '-exported-', PDB: 'C:\WINDOWS\System32\DriverStore\FileRepository\nv_dispig.inf_amd64_0afec3f2050014a0\nvppex.dll', fileVersion: 32.0.15.6094
+C:\WINDOWS\System32\clbcatq.dll:clbcatq.dll (00007FFABD830000), size: 692224 (result: 0), SymType: '-exported-', PDB: 'C:\WINDOWS\System32\clbcatq.dll', fileVersion: 2001.12.10941.16384
+C:\WINDOWS\system32\wbem\wbemprox.dll:wbemprox.dll (00007FFAB27B0000), size: 69632 (result: 0), SymType: '-exported-', PDB: 'C:\WINDOWS\system32\wbem\wbemprox.dll', fileVersion: 10.0.19041.4474
+C:\WINDOWS\SYSTEM32\wbemcomn.dll:wbemcomn.dll (00007FFAB22A0000), size: 589824 (result: 0), SymType: '-exported-', PDB: 'C:\WINDOWS\SYSTEM32\wbemcomn.dll', fileVersion: 10.0.19041.5794
+C:\WINDOWS\system32\wbem\wbemsvc.dll:wbemsvc.dll (00007FFAAEE20000), size: 81920 (result: 0), SymType: '-exported-', PDB: 'C:\WINDOWS\system32\wbem\wbemsvc.dll', fileVersion: 10.0.19041.4474
+C:\WINDOWS\system32\wbem\fastprox.dll:fastprox.dll (00007FFAAF2E0000), size: 1097728 (result: 0), SymType: '-exported-', PDB: 'C:\WINDOWS\system32\wbem\fastprox.dll', fileVersion: 10.0.19041.5794
+C:\WINDOWS\SYSTEM32\amsi.dll:amsi.dll (00007FFAAC400000), size: 126976 (result: 0), SymType: '-exported-', PDB: 'C:\WINDOWS\SYSTEM32\amsi.dll', fileVersion: 10.0.19041.4355
+C:\WINDOWS\SYSTEM32\USERENV.dll:USERENV.dll (00007FFABC3E0000), size: 188416 (result: 0), SymType: '-exported-', PDB: 'C:\WINDOWS\SYSTEM32\USERENV.dll', fileVersion: 10.0.19041.5794
+C:\ProgramData\Microsoft\Windows Defender\Platform\4.18.26050.15-0\MpOav.dll:MpOav.dll (00007FFAAC350000), size: 675840 (result: 0), SymType: '-exported-', PDB: 'C:\ProgramData\Microsoft\Windows Defender\Platform\4.18.26050.15-0\MpOav.dll', fileVersion: 4.18.26050.15
+C:\WINDOWS\System32\MMDevApi.dll:MMDevApi.dll (00007FFAB5FF0000), size: 544768 (result: 0), SymType: '-exported-', PDB: 'C:\WINDOWS\System32\MMDevApi.dll', fileVersion: 10.0.19041.5915
+C:\WINDOWS\SYSTEM32\AUDIOSES.DLL:AUDIOSES.DLL (00007FFAB60D0000), size: 1576960 (result: 0), SymType: '-exported-', PDB: 'C:\WINDOWS\SYSTEM32\AUDIOSES.DLL', fileVersion: 10.0.19041.5794
+C:\WINDOWS\SYSTEM32\resourcepolicyclient.dll:resourcepolicyclient.dll (00007FFAB9F80000), size: 81920 (result: 0), SymType: '-exported-', PDB: 'C:\WINDOWS\SYSTEM32\resourcepolicyclient.dll', fileVersion: 10.0.19041.4355
+E:\SteamLibrary\steamapps\common\RimWorld\RimWorldWin64_Data\Plugins\x86_64\lib_burst_generated.dll:lib_burst_generated.dll (00007FFAB87B0000), size: 126976 (result: 0), SymType: '-exported-', PDB: 'E:\SteamLibrary\steamapps\common\RimWorld\RimWorldWin64_Data\Plugins\x86_64\lib_burst_generated.dll'
+C:\WINDOWS\SYSTEM32\xinput1_3.dll:xinput1_3.dll (0000000000400000), size: 122880 (result: 0), SymType: '-exported-', PDB: 'C:\WINDOWS\SYSTEM32\xinput1_3.dll', fileVersion: 9.18.944.0
+C:\WINDOWS\SYSTEM32\dcomp.dll:dcomp.dll (00007FFAB7600000), size: 1982464 (result: 0), SymType: '-exported-', PDB: 'C:\WINDOWS\SYSTEM32\dcomp.dll', fileVersion: 10.0.19041.7181
+C:\WINDOWS\SYSTEM32\textinputframework.dll:textinputframework.dll (00007FFA93840000), size: 1019904 (result: 0), SymType: '-exported-', PDB: 'C:\WINDOWS\SYSTEM32\textinputframework.dll', fileVersion: 10.0.19041.6926
+C:\WINDOWS\SYSTEM32\CoreUIComponents.dll:CoreUIComponents.dll (00007FFAB8380000), size: 3518464 (result: 0), SymType: '-exported-', PDB: 'C:\WINDOWS\SYSTEM32\CoreUIComponents.dll', fileVersion: 10.0.19041.3636
+C:\WINDOWS\SYSTEM32\CoreMessaging.dll:CoreMessaging.dll (00007FFAB8830000), size: 991232 (result: 0), SymType: '-exported-', PDB: 'C:\WINDOWS\SYSTEM32\CoreMessaging.dll', fileVersion: 10.0.19041.7181
+C:\WINDOWS\SYSTEM32\wintypes.dll:wintypes.dll (00007FFAB8ED0000), size: 1404928 (result: 0), SymType: '-exported-', PDB: 'C:\WINDOWS\SYSTEM32\wintypes.dll', fileVersion: 10.0.19041.7181
+E:\SteamLibrary\steamapps\common\RimWorld\RimWorldWin64_Data\Plugins\x86_64\steam_api64.dll:steam_api64.dll (00007FFAB8730000), size: 311296 (result: 0), SymType: '-exported-', PDB: 'E:\SteamLibrary\steamapps\common\RimWorld\RimWorldWin64_Data\Plugins\x86_64\steam_api64.dll', fileVersion: 6.91.21.57
+D:\Program Files (x86)\Steam2\steamclient64.dll:steamclient64.dll (00007FFA2D510000), size: 26595328 (result: 0), SymType: '-exported-', PDB: 'D:\Program Files (x86)\Steam2\steamclient64.dll', fileVersion: 10.76.72.86
+D:\Program Files (x86)\Steam2\tier0_s64.dll:tier0_s64.dll (00007FFA69620000), size: 3203072 (result: 0), SymType: '-exported-', PDB: 'D:\Program Files (x86)\Steam2\tier0_s64.dll', fileVersion: 10.76.72.86
+D:\Program Files (x86)\Steam2\vstdlib_s64.dll:vstdlib_s64.dll (00007FFA69080000), size: 794624 (result: 0), SymType: '-exported-', PDB: 'D:\Program Files (x86)\Steam2\vstdlib_s64.dll', fileVersion: 10.76.72.86
+C:\WINDOWS\SYSTEM32\MSWSOCK.dll:MSWSOCK.dll (00007FFABBC40000), size: 434176 (result: 0), SymType: '-exported-', PDB: 'C:\WINDOWS\SYSTEM32\MSWSOCK.dll', fileVersion: 10.0.19041.5915
+C:\WINDOWS\SYSTEM32\Secur32.dll:Secur32.dll (00007FFAACC70000), size: 49152 (result: 0), SymType: '-exported-', PDB: 'C:\WINDOWS\SYSTEM32\Secur32.dll', fileVersion: 10.0.19041.3636
+C:\WINDOWS\SYSTEM32\SSPICLI.DLL:SSPICLI.DLL (00007FFABC410000), size: 204800 (result: 0), SymType: '-exported-', PDB: 'C:\WINDOWS\SYSTEM32\SSPICLI.DLL', fileVersion: 10.0.19041.7181
+C:\Windows\System32\Windows.UI.dll:Windows.UI.dll (00007FFA92680000), size: 1314816 (result: 0), SymType: '-exported-', PDB: 'C:\Windows\System32\Windows.UI.dll', fileVersion: 10.0.19041.7181
+C:\Windows\System32\InputHost.dll:InputHost.dll (00007FFA92E10000), size: 1384448 (result: 0), SymType: '-exported-', PDB: 'C:\Windows\System32\InputHost.dll', fileVersion: 10.0.19041.7181
+C:\Windows\System32\WindowManagementAPI.dll:WindowManagementAPI.dll (00007FFAB3CE0000), size: 659456 (result: 0), SymType: '-exported-', PDB: 'C:\Windows\System32\WindowManagementAPI.dll'
+C:\WINDOWS\SYSTEM32\twinapi.appcore.dll:twinapi.appcore.dll (00007FFAB40D0000), size: 2109440 (result: 0), SymType: '-exported-', PDB: 'C:\WINDOWS\SYSTEM32\twinapi.appcore.dll', fileVersion: 10.0.19041.7181
+C:\Windows\System32\PROPSYS.dll:PROPSYS.dll (00007FFAB9800000), size: 999424 (result: 0), SymType: '-exported-', PDB: 'C:\Windows\System32\PROPSYS.dll', fileVersion: 7.0.19041.5794
+C:\WINDOWS\SYSTEM32\Msacm32.DLL:Msacm32.DLL (00007FFA84B20000), size: 122880 (result: 0), SymType: '-exported-', PDB: 'C:\WINDOWS\SYSTEM32\Msacm32.DLL', fileVersion: 10.0.19041.1
+C:\WINDOWS\SYSTEM32\winmmbase.dll:winmmbase.dll (00007FFA7F600000), size: 155648 (result: 0), SymType: '-exported-', PDB: 'C:\WINDOWS\SYSTEM32\winmmbase.dll', fileVersion: 10.0.19041.1
+C:\Windows\System32\l3codeca.acm:l3codeca.acm (00007FFAA80B0000), size: 110592 (result: 0), SymType: '-exported-', PDB: 'C:\Windows\System32\l3codeca.acm', fileVersion: 1.9.0.401
+C:\WINDOWS\System32\NSI.dll:NSI.dll (00007FFABDEB0000), size: 32768 (result: 0), SymType: '-exported-', PDB: 'C:\WINDOWS\System32\NSI.dll', fileVersion: 10.0.19041.7181
+C:\WINDOWS\SYSTEM32\dhcpcsvc6.DLL:dhcpcsvc6.DLL (00007FFAB5580000), size: 94208 (result: 0), SymType: '-exported-', PDB: 'C:\WINDOWS\SYSTEM32\dhcpcsvc6.DLL', fileVersion: 10.0.19041.7417
+C:\WINDOWS\SYSTEM32\dhcpcsvc.DLL:dhcpcsvc.DLL (00007FFAB5560000), size: 122880 (result: 0), SymType: '-exported-', PDB: 'C:\WINDOWS\SYSTEM32\dhcpcsvc.DLL', fileVersion: 10.0.19041.7417
+C:\WINDOWS\SYSTEM32\DNSAPI.dll:DNSAPI.dll (00007FFABB920000), size: 831488 (result: 0), SymType: '-exported-', PDB: 'C:\WINDOWS\SYSTEM32\DNSAPI.dll', fileVersion: 10.0.19041.7417
+C:\Windows\System32\rasadhlp.dll:rasadhlp.dll (00007FFAAEDC0000), size: 40960 (result: 0), SymType: '-exported-', PDB: 'C:\Windows\System32\rasadhlp.dll', fileVersion: 10.0.19041.6926
+C:\WINDOWS\System32\fwpuclnt.dll:fwpuclnt.dll (00007FFAB26F0000), size: 524288 (result: 0), SymType: '-exported-', PDB: 'C:\WINDOWS\System32\fwpuclnt.dll', fileVersion: 10.0.19041.7291
+C:\WINDOWS\SYSTEM32\gpapi.dll:gpapi.dll (00007FFABBCB0000), size: 143360 (result: 0), SymType: '-exported-', PDB: 'C:\WINDOWS\SYSTEM32\gpapi.dll', fileVersion: 10.0.19041.7181
+C:\WINDOWS\system32\napinsp.dll:napinsp.dll (00007FFA90A40000), size: 94208 (result: 0), SymType: '-exported-', PDB: 'C:\WINDOWS\system32\napinsp.dll', fileVersion: 10.0.19041.3636
+C:\WINDOWS\system32\pnrpnsp.dll:pnrpnsp.dll (00007FFA90A90000), size: 110592 (result: 0), SymType: '-exported-', PDB: 'C:\WINDOWS\system32\pnrpnsp.dll', fileVersion: 10.0.19041.3636
+C:\WINDOWS\system32\wshbth.dll:wshbth.dll (00007FFAB8D40000), size: 118784 (result: 0), SymType: '-exported-', PDB: 'C:\WINDOWS\system32\wshbth.dll', fileVersion: 10.0.19041.5848
+C:\WINDOWS\system32\NLAapi.dll:NLAapi.dll (00007FFAB7CD0000), size: 118784 (result: 0), SymType: '-exported-', PDB: 'C:\WINDOWS\system32\NLAapi.dll', fileVersion: 10.0.19041.7058
+C:\WINDOWS\System32\winrnr.dll:winrnr.dll (00007FFA90A70000), size: 73728 (result: 0), SymType: '-exported-', PDB: 'C:\WINDOWS\System32\winrnr.dll', fileVersion: 10.0.19041.3636
+C:\WINDOWS\SYSTEM32\dbghelp.dll:dbghelp.dll (00007FFAAEF10000), size: 2101248 (result: 0), SymType: '-exported-', PDB: 'C:\WINDOWS\SYSTEM32\dbghelp.dll', fileVersion: 10.0.19041.5848
+  ERROR: SymGetSymFromAddr64, GetLastError: 'Es wurde versucht, auf eine unzulässige Adresse zuzugreifen.' (Address: 00007FF9E74BB64B)
+0x00007FF9E74BB64B (UnityPlayer) (function-name not available)
+0x00007FF9E7A8FA96 (UnityPlayer) UnityMain
+0x00007FF9E7A90639 (UnityPlayer) UnityMain
+0x00007FF9E7A83D08 (UnityPlayer) UnityMain
+0x00007FF9E7A938F6 (UnityPlayer) UnityMain
+0x00007FF9E7A93375 (UnityPlayer) UnityMain
+0x00007FF9E7A87603 (UnityPlayer) UnityMain
+0x00007FF9E7AC2EBA (UnityPlayer) UnityMain
+0x00007FF9E7AC1038 (UnityPlayer) UnityMain
+  ERROR: SymGetSymFromAddr64, GetLastError: 'Es wurde versucht, auf eine unzulässige Adresse zuzugreifen.' (Address: 00007FF9E6FF3175)
+0x00007FF9E6FF3175 (UnityPlayer) (function-name not available)
+0x0000015FC71BA4E9 (Mono JIT Code) (wrapper managed-to-native) UnityEngine.GUIStyle:Internal_CalcHeight (UnityEngine.GUIStyle,UnityEngine.GUIContent,single)
+0x0000015FC71BA3CB (Mono JIT Code) UnityEngine.GUIStyle:CalcHeight (UnityEngine.GUIContent,single)
+0x0000015FC71AEE13 (Mono JIT Code) Verse.Text:CalcHeight (string,single)
+0x00000161864AC1BB (Mono JIT Code) Verse.Widgets:LabelCacheHeight (UnityEngine.Rect&,string,bool,bool)
+0x00000161864AB7AB (Mono JIT Code) RimWorld.MainTabWindow_Research:ViewSize (RimWorld.ResearchTabDef)
+0x0000016186391B83 (Mono JIT Code) RimWorld.MainTabWindow_Research:set_CurTab (RimWorld.ResearchTabDef)
+0x00000161864AB593 (Mono JIT Code) RimWorld.MainTabWindow_Research:Select (Verse.ResearchProjectDef)
+0x00000161864AB513 (Mono JIT Code) FluffyResearchTree.Queue:focusStartedProject (Verse.ResearchProjectDef)
+0x00000161864A8633 (Mono JIT Code) FluffyResearchTree.Queue:AttemptBeginResearch ()
+0x0000016186038093 (Mono JIT Code) FluffyResearchTree.Queue:TryStartNext (Verse.ResearchProjectDef)
+0x0000016186037E13 (Mono JIT Code) FluffyResearchTree.ResearchManager_FinishProject:Postfix (Verse.ResearchProjectDef)
+0x00000161852A58AB (Mono JIT Code) (wrapper dynamic-method) MonoMod.Utils.DynamicMethodDefinition:RimWorld.ResearchManager.FinishProject_Patch4 (RimWorld.ResearchManager,Verse.ResearchProjectDef,bool,Verse.Pawn,bool)
+0x0000016185CC9B6B (Mono JIT Code) RimworldArchipelago.APResearchManager:CompleteLocations (System.Collections.ObjectModel.ReadOnlyCollection`1<long>)
+0x0000016186047E4B (Mono JIT Code) RimworldArchipelago.ArchipelagoGameComponent:FinalizeInit ()
+0x0000016186047D5F (Mono JIT Code) Verse.GameComponentUtility:FinalizeInit ()
+0x000001618526B82B (Mono JIT Code) (wrapper dynamic-method) MonoMod.Utils.DynamicMethodDefinition:Verse.Game.FinalizeInit_Patch4 (Verse.Game)
+0x0000016185D3AA83 (Mono JIT Code) Verse.Game:LoadGame ()
+0x00000161852D3BA3 (Mono JIT Code) (wrapper dynamic-method) MonoMod.Utils.DynamicMethodDefinition:Verse.SavedGameLoaderNow.LoadGameFromSaveFileNow_Patch1 (string)
+0x0000016185D39AE3 (Mono JIT Code) Verse.Root_Play/<>c:<Start>b__1_1 ()
+0x0000015FCE6702EE (Mono JIT Code) Verse.LongEventHandler:RunEventFromAnotherThread (System.Action)
+0x0000015FCE67026B (Mono JIT Code) Verse.LongEventHandler/<>c:<UpdateCurrentAsynchronousEvent>b__28_0 ()
+0x0000015FCE6701A6 (Mono JIT Code) System.Threading.ThreadHelper:ThreadStart_Context (object)
+0x0000015FC5FD01DE (Mono JIT Code) System.Threading.ExecutionContext:RunInternal (System.Threading.ExecutionContext,System.Threading.ContextCallback,object,bool)
+0x0000015FC5FAFECB (Mono JIT Code) System.Threading.ExecutionContext:Run (System.Threading.ExecutionContext,System.Threading.ContextCallback,object,bool)
+0x0000015FCE67005B (Mono JIT Code) System.Threading.ExecutionContext:Run (System.Threading.ExecutionContext,System.Threading.ContextCallback,object)
+0x0000015FCE20FEA3 (Mono JIT Code) System.Threading.ThreadHelper:ThreadStart ()
+0x0000015FCE20FDF6 (Mono JIT Code) (wrapper runtime-invoke) object:runtime_invoke_void__this__ (object,intptr,intptr,intptr)
+0x00007FF9E65E4C1E (mono-2.0-bdwgc) mono_jit_set_domain
+0x00007FF9E651D254 (mono-2.0-bdwgc) mono_object_get_virtual_method
+0x00007FF9E6520B3D (mono-2.0-bdwgc) mono_runtime_delegate_invoke
+0x00007FF9E654FA2D (mono-2.0-bdwgc) mono_profiler_init_etw
+0x00007FF9E654FBEE (mono-2.0-bdwgc) mono_profiler_init_etw
+0x00007FFABD3F7374 (KERNEL32) BaseThreadInitThunk
+0x00007FFABEF1CC91 (ntdll) RtlUserThreadStart
+
+========== END OF STACKTRACE ===========
+
+A crash has been intercepted by the crash handler. For call stack and other details, see the latest crash report generated in:
+ * C:/Users/fabri/AppData/Local/Temp/Ludeon Studios/RimWorld by Ludeon Studios/Crashes
